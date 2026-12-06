@@ -1,0 +1,36 @@
+{
+  "locked_at_utc": "2026-12-06T22:34:14+00:00",
+  "models_locked": true,
+  "mlp": {
+    "weights_sha256": "685cbaa1645ad0ac5dc70afe77c2504d9af430f27be7bfc891e03291ebe4800e",
+    "commit": "5c615021dd79178c8df1816893c131521cc8cb54",
+    "architecture": "252 -> 32 ReLU -> 2",
+    "threshold": 0.5,
+    "scaler": "StandardScaler fit on train_ecg.npz"
+  },
+  "svm": {
+    "commit": "9a2eb2504e88d6c1a9ccc6da435698f73cd5487b",
+    "pipeline": "StandardScaler + SVC(kernel='rbf', C=1.0, gamma=0.01)",
+    "features": [
+      "Maximum_Amplitude",
+      "Minimum_Amplitude",
+      "Peak_to_Peak",
+      "Signal_Energy",
+      "Standard_Deviation",
+      "Mean_Absolute_Amplitude",
+      "Maximum_Slope",
+      "Waveform_Length"
+    ],
+    "decision": "decision_function > 0",
+    "train_features_sha256": "fd28e0ae3bf9aed97322938ee2a0341f797a34cf9838d2b4a7fcec7171701d20"
+  },
+  "test_data": {
+    "commit": "f2bac084c1dd4bda838da306b0956c7c7faf4855",
+    "test_ecg_sha256": "0e69efd91dabd8197e51706df05390374f995832a1292cb3cb7bbde4e446bc02"
+  },
+  "versions": {
+    "scikit-learn": "1.6.1",
+    "torch": "2.14.1+cpu",
+    "numpy": "2.4.6"
+  }
+}
