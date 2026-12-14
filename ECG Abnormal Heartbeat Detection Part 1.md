@@ -60,9 +60,9 @@ demonstration patient must be absent from model training and validation for show
 
 | Team Member | Responsibility |
 | --- | --- |
-| Justin |  |
-| Gian |  |
-| Anaya |  |
+| Justin | Data Cleaning/Preparation |
+| Gian | MLP Model Developer/Analyst |
+| Anaya | SVM Model Developer/Analyst |
 
 ## Dates
 
